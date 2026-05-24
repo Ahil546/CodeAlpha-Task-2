@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Neon Gallery with Lightbox</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="sytle.css">
+</head>
+<body>
+
+    <!-- Stars Canvas Layout Background -->
+    <canvas id="stars-canvas"></canvas>
+    <div class="cosmic-glow"></div>
+    <div class="cosmic-glow-2"></div>
+
+    <!-- Navigation Header -->
+    <nav class="navbar">
+        <a href="#" class="nav-logo">Neo<span>Grid</span></a>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <h1 class="gallery-title">Visual <span>Showcase</span></h1>
+        
+        <!-- Interactive Section Filters -->
+        <div class="filter-section">
+            <button class="filter-btn active" data-target="all">All Items</button>
+            <button class="filter-btn" data-target="nature">Nature</button>
+            <button class="filter-btn" data-target="tech">Tech</button>
+            <button class="filter-btn" data-target="travel">Travel</button>
+        </div>
+        
+        <!-- Clean Responsive Grid Layout -->
+        <div class="gallery-grid">
+            
+            <!-- Nature 1 -->
+            <div class="gallery-item" data-category="nature" data-tilt>
+                <img src="landsacpe.jpg"Ocean View">
+                <div class="item-overlay">
+                    <div class="overlay-content">
+                        <h3>Deep Ocean</h3>
+                        <p>Nature</p>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Travel 1 -->
+            <div class="gallery-item pink-glow" data-category="travel" data-tilt>
+                <img src="travel.jpg" alt="Mountains">
+                <div class="item-overlay">
+                    <div class="overlay-content">
+                        <h3>Starry Peaks</h3>
+                        <p>Travel</p>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tech 1 -->
+            <div class="gallery-item" data-category="tech" data-tilt>
+                <img src="tech gird.jpg" alt="Cyberpunk">
+                <div class="item-overlay">
+                    <div class="overlay-content">
+                        <h3>Cyber World</h3>
+                        <p>Tech</p>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nature 2 -->
+            <div class="gallery-item pink-glow" data-category="nature" data-tilt>
+                <img src="nzature scenery.jpg" alt="Forest">
+                <div class="item-overlay">
+                    <div class="overlay-content">
+                        <h3>Mystic Woods</h3>
+                        <p>Nature</p>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Travel 2 -->
+            <div class="gallery-item" data-category="travel" data-tilt>
+                <img src="travel3.jpg" alt="Sunset">
+                <div class="item-overlay">
+                    <div class="overlay-content">
+                        <h3>Golden Hour</h3>
+                        <p>Travel</p>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tech 2 -->
+            <div class="gallery-item pink-glow" data-category="tech" data-tilt>
+                <img src="neon flex.jpg" alt="Neon Art">
+                <div class="item-overlay">
+                    <div class="overlay-content">
+                        <h3>Neon Flux</h3>
+                        <p>Tech</p>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nature 3 (NEW) -->
+            <div class="gallery-item" data-category="nature" data-tilt>
+                <img src="landsacpe.jpg" alt="Autumn Trees">
+                <div class="item-overlay">
+                    <div class="overlay-content">
+                        <h3>Crimson Leaf</h3>
+                        <p>Nature</p>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Travel 3 (NEW) -->
+            <div class="gallery-item pink-glow" data-category="travel" data-tilt>
+                <img src="trvel.jpg" alt="Cityscape night">
+                <div class="item-overlay">
+                    <div class="overlay-content">
+                        <h3>Tokyo Lights</h3>
+                        <p>Travel</p>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tech 3 (NEW) -->
+            <div class="gallery-item" data-category="tech" data-tilt>
+                <img src="shape of world.jpg" alt="Gaming Setup">
+                <div class="item-overlay">
+                    <div class="overlay-content">
+                        <h3>Matrix Grid</h3>
+                        <p>Tech</p>
+                        <i class="fa-solid fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Lightbox Modal Container -->
+    <div class="lightbox-modal" id="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" id="close-lightbox"><i class="fa-solid fa-xmark"></i></span>
+            <span class="lightbox-btn btn-prev" id="prev-btn"><i class="fa-solid fa-chevron-left"></i></span>
+            <img src="" alt="Enlarged" class="lightbox-img" id="lightbox-img">
+            <span class="lightbox-btn btn-next" id="next-btn"><i class="fa-solid fa-chevron-right"></i></span>
+            <div class="lightbox-caption" id="lightbox-caption">Caption Text</div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p class="footer-text">© 2026 NeoGrid Gallery. Crafted for excellence.</p>
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Vanilla Tilt JS CDN (For 3D Effect) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+
+   <script src="script.js"></script>
+</body>
+</html>
